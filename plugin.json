@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "oim",
+  "displayName": "OIM",
+  "version": "1.0.0",
+  "description": "Design, animate, and export signed Format 2.0 interactive .oim.png images with OIM's remote MCP connector.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a new multilingual OIM project and design a hero card with entrance animations",
+    "Inspect the layers on my active OIM-Studio page and improve its typography and contrast",
+    "Export my active OIM page as a signed .oim.png file"
+  ],
+  "author": {
+    "name": "Xue Studios LLC",
+    "url": "https://oim.media"
+  },
+  "homepage": "https://oim.media/docs/api/mcp",
+  "repository": "https://github.com/oim-media/antigravity-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "oim",
+    "interactive-images",
+    "design",
+    "animation",
+    "mcp",
+    "svg"
+  ]
+}
