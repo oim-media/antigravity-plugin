@@ -9,11 +9,16 @@ Design, animate, and export signed Format 2.0 interactive `.oim.png` images dire
 
 ## Available MCP Tool Groups
 
-- **Projects & Pages**: `oim_create_project`, `oim_add_page`, `oim_add_pages`, `oim_list_pages`, `oim_select_page`, `oim_rename_page`, `oim_set_languages`
+- **Projects & Pages**: `oim_create_project`, `oim_add_page`, `oim_add_pages`, `oim_list_pages`, `oim_select_page`, `oim_rename_page`, `oim_delete_page`, `oim_set_languages`
 - **Canvas**: `oim_set_canvas_size`, `oim_set_canvas_background`, `oim_set_canvas_texture`, `oim_apply_theme`, `oim_clear_canvas`
-- **Layers**: `oim_create_shape`, `oim_create_artistic_text`, `oim_create_card`, `oim_create_mask`, `oim_update_shape`, `oim_batch_design`, `oim_auto_layout`, `oim_ungroup_layers`, `oim_convert_group_to_component`
-- **Images & Motion**: `oim_upload_media`, `oim_crop_layer`, `oim_apply_filter`, `oim_set_animation`, `oim_configure_scene_loop`
-- **Reading & Export**: `oim_get_canvas_summary`, `oim_inspect_layers`, `oim_search_elements`, `oim_design_guide`, `oim_preview`, `oim_export`, `oim_export_status`, `oim_export_to_blog`
+- **Layers**: `oim_create_shape`, `oim_create_artistic_text`, `oim_create_card`, `oim_create_mask`, `oim_update_shape`, `oim_batch_design`, `oim_auto_layout`, `oim_ungroup_layers`
+- **Components**: `oim_list_components`, `oim_insert_component`, `oim_convert_group_to_component`
+- **Images & Icons**: `oim_upload_media`, `oim_request_upload`, `oim_search_elements`, `oim_search_icons`, `oim_crop_layer`, `oim_apply_filter`
+- **Fonts**: `oim_create_font`, `oim_list_fonts`, `oim_create_vector_lettering`
+- **Motion**: `oim_set_animation`, `oim_configure_scene_loop`, `oim_set_states`
+- **Reading & Export**: `oim_get_canvas_summary`, `oim_inspect_layers`, `oim_design_guide`, `oim_preview`, `oim_export`, `oim_export_status`, `oim_release_canvas`
+
+Agents cannot see the list of your projects. To work on one you already have, open it in the editor, copy its id from **Settings → Connections**, and give it to the agent.
 
 ## Setup & Prerequisites
 

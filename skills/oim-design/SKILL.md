@@ -15,7 +15,7 @@ Format 2.0 `.oim.png` works directly on the user's OIM-Studio account.
 
 1. **Read the design rules first**: Call `oim_design_guide` before composing a new page so canvas sizing, contrast, typography, and safe margins match OIM-Studio conventions.
 2. **Project & page setup**:
-   - Use `oim_create_project` (or `oim_list_pages` / `oim_select_page` on an existing project).
+   - Use `oim_create_project` (or `oim_list_pages` / `oim_select_page` on an existing project; you cannot list the user's projects, so ask for its id: it is in the editor, under Settings → Connections).
    - Declare embedded languages early with `oim_set_languages` (for example `["en", "es"]`) and provide localized `content` maps on text layers.
 3. **Compose layers**:
    - Configure canvas size and background with `oim_set_canvas_size`, `oim_set_canvas_background`, or `oim_apply_theme`.
